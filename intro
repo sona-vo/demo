@@ -1,0 +1,7 @@
+
+
+configuration
+ email , name
+
+ git config --global user.email "mailid"
+ git config --global user.name "name"
